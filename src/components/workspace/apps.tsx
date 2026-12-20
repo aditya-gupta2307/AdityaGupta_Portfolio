@@ -204,7 +204,7 @@ export function ContactList({ compact = false }: { compact?: boolean }) {
           <Icon name="file" />
           <span>
             <strong>Resume</strong>
-            PDF · updated Fall 2026
+            PDF · updated December 2026
           </span>
         </a>
       </li>

@@ -15,7 +15,7 @@ export function Resume() {
           <h2 id="resume-title" className="section__title">
             The one-page version.
           </h2>
-          <p className="section__lead">Education, skills, projects and activities — updated for Fall 2026.</p>
+          <p className="section__lead">Education, skills, projects and activities — updated December 2026.</p>
           <div className="resume__actions">
             <a className="btn btn--primary" href={profile.links.resume} target="_blank" rel="noopener noreferrer">
               <Icon name="external" /> View resume
