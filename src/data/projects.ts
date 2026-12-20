@@ -35,9 +35,10 @@ export const undercut: Project = {
   built: [
     'Built and launched the whole site: forecasts, title odds, a lap-by-lap race replay, a pit-strategy lab and a model report card.',
     'Collected and cleaned race data from three public sources (Jolpica, OpenF1, Open-Meteo), matching records into one consistent dataset.',
-    'Created a prediction model that rates drivers and cars from past results, then simulates each race thousands of times to estimate every driver’s chances.',
+    'Created a prediction model that rates drivers and cars from past results, then simulates each race 20,000 times to estimate every driver’s chances.',
     'Designed interactive charts and dashboards — win-probability heatmaps and title trends — that turn raw timing data into readable insights.',
-    'Used AI tools to build and test features faster, and measured the model’s accuracy against real race results with a walk-forward backtest.',
+    'Defined the concept, feature set and priorities, and directed AI-assisted development from first idea to launch.',
+    'Compared the model’s past forecasts with real race results to measure its accuracy across the season.',
     'Cut duplicate data requests with a shared request queue and caching, keeping the site within the free APIs’ rate limits.',
   ],
   interesting: [
@@ -82,6 +83,7 @@ export const portfolioProject: Project = {
   built: [
     'Modelled the entire desk in code with Three.js — no downloaded 3D assets — and choreographed the camera to the page scroll.',
     'Built the in-monitor workspace: a desktop with windows, a portfolio terminal and a project dashboard, all as accessible HTML.',
+    'Set the concept, layout and content, and used AI-assisted development to build and refine it.',
   ],
   interesting: ['Procedural geometry and materials', 'Scroll-linked camera timeline', 'WebGL-to-HTML handoff'],
   stack: ['TypeScript', 'React', 'Three.js', 'React Three Fiber', 'GSAP', 'Vite'],
