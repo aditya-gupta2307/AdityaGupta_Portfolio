@@ -56,8 +56,8 @@ function Desktop({ interactive }: { interactive: boolean }) {
             <span className="widget__text">in the portfolio terminal</span>
           </button>
           <button type="button" className="widget" tabIndex={t} onClick={() => openApp('about')}>
-            <span className="widget__label">{education.inProgress.term}</span>
-            <span className="widget__title">{education.inProgress.courses.map((c) => c.code).join(' · ')}</span>
+            <span className="widget__label">{education.latestTerm.term}</span>
+            <span className="widget__title">{education.latestTerm.courses.map((c) => c.code).join(' · ')}</span>
             <span className="widget__text">{profile.year} at Purdue</span>
           </button>
         </div>

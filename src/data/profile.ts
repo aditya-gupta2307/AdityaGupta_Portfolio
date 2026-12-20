@@ -41,7 +41,7 @@ export const education = {
     { code: 'MA', name: 'Calculus I & II' },
     { code: 'ECON 251', name: 'Microeconomics' },
   ],
-  inProgress: {
+  latestTerm: {
     term: 'Fall 2026',
     courses: [
       { code: 'CS 251', name: 'Data Structures & Algorithms' },

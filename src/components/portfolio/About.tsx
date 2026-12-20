@@ -51,7 +51,7 @@ export function About() {
             </dl>
             <div className="edu__courses">
               <div>
-                <h4>Completed</h4>
+                <h4>Earlier courses</h4>
                 <ul>
                   {education.completed.map((c) => (
                     <li key={c.name}>
@@ -61,9 +61,9 @@ export function About() {
                 </ul>
               </div>
               <div>
-                <h4>In progress · {education.inProgress.term}</h4>
+                <h4>{education.latestTerm.term}</h4>
                 <ul>
-                  {education.inProgress.courses.map((c) => (
+                  {education.latestTerm.courses.map((c) => (
                     <li key={c.code}>
                       <span className="mono">{c.code}</span> {c.name}
                     </li>

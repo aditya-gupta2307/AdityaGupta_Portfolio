@@ -112,10 +112,10 @@ export function run(raw: string, history: string[]): CommandResult {
           out(`${education.school} — ${education.college}`, 'head'),
           out(`${education.degree} · ${education.graduation}`),
           ...education.honors.map((h) => out(`★ ${h}`, 'accent')),
-          out('Completed:', 'muted'),
+          out('Earlier courses:', 'muted'),
           ...education.completed.map((c) => out(`  ${c.code.padEnd(9)} ${c.name}`)),
-          out(`In progress (${education.inProgress.term}):`, 'muted'),
-          ...education.inProgress.courses.map((c) => out(`  ${c.code.padEnd(9)} ${c.name}`)),
+          out(`${education.latestTerm.term}:`, 'muted'),
+          ...education.latestTerm.courses.map((c) => out(`  ${c.code.padEnd(9)} ${c.name}`)),
           ...certifications.map((c) => out(`Certificate: ${c.name} (${c.issuer}) — ${c.status}`, 'muted')),
         ],
       };

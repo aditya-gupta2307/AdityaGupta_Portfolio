@@ -8,10 +8,10 @@ import { useStore } from '../../state/store';
 import { education } from '../../data/profile';
 
 /* ------------------------------------------------------------------ */
-/* Purdue: current coursework books and a small nameplate              */
+/* Purdue: latest coursework books and a small nameplate               */
 /* ------------------------------------------------------------------ */
 
-const BOOKS = education.inProgress.courses.slice(0, 3).map((c, i) => ({
+const BOOKS = education.latestTerm.courses.slice(0, 3).map((c, i) => ({
   ...c,
   h: [0.03, 0.024, 0.027][i],
   w: [0.2, 0.19, 0.205][i],
