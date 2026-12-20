@@ -117,7 +117,7 @@ export function run(raw: string, history: string[]): CommandResult {
           ...education.completed.map((c) => out(`  ${c.code.padEnd(9)} ${c.name}`)),
           out(`${education.latestTerm.term}:`, 'muted'),
           ...education.latestTerm.courses.map((c) => out(`  ${c.code.padEnd(9)} ${c.name}`)),
-          ...certifications.map((c) => out(`Certificate: ${c.name} (${c.issuer}) — ${c.status}`, 'muted')),
+          ...certifications.map((c) => out(`Certificate: ${c.name}, ${c.issuer} — ${c.status}`, 'muted')),
         ],
       };
 
