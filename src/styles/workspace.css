@@ -503,6 +503,9 @@
   color: var(--muted);
   font-size: 13px;
 }
+.app-facts__item {
+  display: block;
+}
 .app-facts dd {
   margin: 0;
   color: var(--white);

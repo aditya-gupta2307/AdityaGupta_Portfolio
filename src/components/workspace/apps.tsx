@@ -99,9 +99,13 @@ function AboutApp() {
           <dd>{education.honors.join(' · ')}</dd>
         </div>
         <div>
-          <dt>Certificate</dt>
+          <dt>Certificates</dt>
           <dd>
-            {certifications[0].name} — {certifications[0].status}
+            {certifications.map((c) => (
+              <span key={c.name} className="app-facts__item">
+                {c.name} — {c.status}
+              </span>
+            ))}
           </dd>
         </div>
       </dl>

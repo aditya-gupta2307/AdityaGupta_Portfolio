@@ -54,9 +54,14 @@ export const education = {
 
 export const certifications = [
   {
-    name: 'IBM Data Science Professional Certificate',
-    issuer: 'Coursera',
-    status: 'In progress · expected 2027',
+    name: 'Machine Learning Specialization',
+    issuer: 'Stanford Online & DeepLearning.AI (Coursera)',
+    status: 'In progress · expected Spring 2027',
+  },
+  {
+    name: 'Google Data Analytics Professional Certificate',
+    issuer: 'Google (Coursera)',
+    status: 'In progress · expected Spring 2027',
   },
 ];
 

@@ -90,7 +90,7 @@ export function About() {
               ))}
             </div>
             <div>
-              <h3 className="about__sub">Certification</h3>
+              <h3 className="about__sub">Certifications</h3>
               {certifications.map((c) => (
                 <p key={c.name} className="activity__title">
                   {c.name}{' '}
