@@ -49,10 +49,15 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     id: 'ai',
-    label: 'AI Tools',
+    label: 'AI-Assisted Development',
     command: 'skills --group ai',
     summary: 'Using AI to research, analyze data, and build and test practical solutions.',
-    skills: [{ name: 'Purdue GenAI Studio' }, { name: 'Research & data analysis with AI' }, { name: 'Building & testing with AI tools', usedIn: 'Undercut' }],
+    skills: [
+      { name: 'Project scoping', usedIn: 'Undercut, this site' },
+      { name: 'Prompt design' },
+      { name: 'Evaluating AI output', usedIn: 'Undercut' },
+      { name: 'Purdue GenAI Studio' },
+    ],
   },
   {
     id: 'tools',
