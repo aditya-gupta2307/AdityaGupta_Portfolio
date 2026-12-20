@@ -87,10 +87,11 @@ export const activities = [
     ],
   },
   {
-    title: 'E2N Presentation — COM 217 class project',
+    title: 'Science Communication Presentations — COM 217 class projects',
     when: 'Fall 2026',
     points: [
       'Developed a presentation teaching middle school students how the recommendation algorithms on TikTok and YouTube decide what users see, explaining technical ideas in simple terms.',
+      'Fact-checked a five-person team’s video on the photoelectric effect and gave the conclusion of the live presentation.',
     ],
   },
 ];

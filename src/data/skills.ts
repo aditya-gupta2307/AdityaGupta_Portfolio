@@ -74,7 +74,7 @@ export const skillGroups: SkillGroup[] = [
     summary: 'How I work with people.',
     skills: [
       { name: 'Written & verbal communication' },
-      { name: 'Presenting', usedIn: 'E2N presentation' },
+      { name: 'Presenting', usedIn: 'COM 217 presentations' },
       { name: 'Process documentation', usedIn: 'Undercut project guide' },
       { name: 'Teamwork', usedIn: 'SeatsNow' },
       { name: 'Organization' },
