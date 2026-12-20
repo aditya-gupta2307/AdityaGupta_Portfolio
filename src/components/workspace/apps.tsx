@@ -95,10 +95,6 @@ function AboutApp() {
           <dd>{education.graduation}</dd>
         </div>
         <div>
-          <dt>GPA</dt>
-          <dd>{education.gpa}</dd>
-        </div>
-        <div>
           <dt>Honours</dt>
           <dd>{education.honors.join(' · ')}</dd>
         </div>

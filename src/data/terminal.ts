@@ -111,7 +111,6 @@ export function run(raw: string, history: string[]): CommandResult {
         lines: [
           out(`${education.school} — ${education.college}`, 'head'),
           out(`${education.degree} · ${education.graduation}`),
-          out(`GPA ${education.gpa}`),
           ...education.honors.map((h) => out(`★ ${h}`, 'accent')),
           out('Completed:', 'muted'),
           ...education.completed.map((c) => out(`  ${c.code.padEnd(9)} ${c.name}`)),

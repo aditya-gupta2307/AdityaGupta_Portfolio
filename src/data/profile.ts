@@ -32,7 +32,6 @@ export const education = {
   degree: 'Bachelor of Science in Computer Science',
   location: 'West Lafayette, IN',
   graduation: 'Expected May 2029',
-  gpa: '3.51 / 4.00',
   honors: ['Dean’s List — Fall 2025, Spring 2026', 'Semester Honors — Fall 2025'],
   completed: [
     { code: 'CS 180', name: 'Problem Solving & Object-Oriented Programming' },
