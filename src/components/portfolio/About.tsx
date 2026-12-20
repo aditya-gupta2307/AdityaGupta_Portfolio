@@ -1,4 +1,4 @@
-import { profile, education, personal, certifications, activities } from '../../data/profile';
+import { profile, education, personal, certifications, experience, activities } from '../../data/profile';
 import { Icon } from '../ui/Icon';
 
 /** Scene 6: the person behind the projects. Warmer light, right-hand column. */
@@ -75,6 +75,19 @@ export function About() {
 
           <div className="about__grid">
             <div>
+              <h3 className="about__sub">Experience</h3>
+              {experience.map((e) => (
+                <div key={e.title} className="activity">
+                  <p className="activity__title">
+                    {e.title} <span className="muted">· {e.when}</span>
+                  </p>
+                  {e.points.map((p) => (
+                    <p key={p} className="activity__point">
+                      {p}
+                    </p>
+                  ))}
+                </div>
+              ))}
               <h3 className="about__sub">Activities</h3>
               {activities.map((a) => (
                 <div key={a.title} className="activity">

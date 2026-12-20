@@ -1,4 +1,4 @@
-import { profile, education, certifications, activities } from './profile';
+import { profile, education, certifications, experience, activities } from './profile';
 import { projects, undercut } from './projects';
 import { skillGroups } from './skills';
 
@@ -41,6 +41,7 @@ export const COMMANDS: { name: string; usage?: string; desc: string }[] = [
   { name: 'whoami', desc: 'who this is' },
   { name: 'about', desc: 'a short introduction' },
   { name: 'education', desc: 'Purdue, coursework and honours' },
+  { name: 'experience', desc: 'where I’ve worked' },
   { name: 'projects', desc: 'what I’ve built' },
   { name: 'skills', usage: 'skills [group]', desc: 'skills, grouped' },
   { name: 'resume', desc: 'open the resume PDF' },
@@ -165,6 +166,9 @@ export function run(raw: string, history: string[]): CommandResult {
           link('instagram.com/_adityaagupta', profile.links.instagram, 'instagram '),
         ],
       };
+
+    case 'experience':
+      return { lines: experience.flatMap((e) => [out(`${e.title} · ${e.when}`, 'head'), ...e.points.map((p) => out(`  ${p}`))]) };
 
     case 'activities':
       return { lines: activities.flatMap((a) => [out(`${a.title} · ${a.when}`, 'head'), ...a.points.map((p) => out(`  ${p}`))]) };

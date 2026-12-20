@@ -65,6 +65,18 @@ export const certifications = [
   },
 ];
 
+export const experience = [
+  {
+    title: 'Math & English Tutor — Step Up Tutoring',
+    when: 'Feb 2026 – Present',
+    points: [
+      'Tutor middle school students in math and English through an off-campus work-study position.',
+      'Explain concepts in plain language and adjust each lesson to the student’s level and pace.',
+      'Balance weekly tutoring with a full-time course load.',
+    ],
+  },
+];
+
 export const activities = [
   {
     title: 'The Data Mine — Seminar I & II',
